@@ -1,0 +1,16 @@
+{
+  "job": {
+    "id": "VARCHAR(36) PRIMARY KEY (UUID or hash of title + company + source_url)",
+    "title": "VARCHAR(255) NOT NULL",
+    "company": "VARCHAR(255) NOT NULL",
+    "description": "TEXT NOT NULL (Full text of the job description)",
+    "requirements": "TEXT (Parsed requirements/qualifications, can be structured or markdown list)",
+    "location": "VARCHAR(255) (e.g., 'San Francisco, CA' or 'Remote')",
+    "source_url": "TEXT NOT NULL (URL to the company career page or job post)",
+    "posting_date": "DATETIME (Date the job was posted, if extracted, else null)",
+    "freshness_score": "REAL (Score from 0.0 to 1.0 or based on age, used to rank fresh postings)",
+    "skills": "TEXT (Comma-separated list or JSON array of key skills/keywords for gap analysis)",
+    "created_at": "DATETIME DEFAULT CURRENT_TIMESTAMP",
+    "updated_at": "DATETIME DEFAULT CURRENT_TIMESTAMP"
+  }
+}

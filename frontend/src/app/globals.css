@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hirescore-50: #eff6ff;
+  --color-hirescore-100: #dbeafe;
+  --color-hirescore-200: #bfdbfe;
+  --color-hirescore-300: #93c5fd;
+  --color-hirescore-400: #60a5fa;
+  --color-hirescore-500: #3b82f6;
+  --color-hirescore-600: #2563eb;
+  --color-hirescore-700: #1d4ed8;
+  --color-hirescore-800: #1e40af;
+  --color-hirescore-900: #1e3a8a;
+  --color-accent-green: #10b981;
+  --color-accent-amber: #f59e0b;
+  --color-accent-red: #ef4444;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
